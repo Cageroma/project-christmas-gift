@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Merry Christmas 💛🎄</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="manifest" href="manifest.json">
+	<link href="https://fonts.googleapis.com/css2?family=Hanalei&family=Rancho&family=Rubik+Bubbles&family=Rubik+Gemstones&family=Rubik+Glitch+Pop&family=Sofia&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Rancho&family=Rubik+Glitch+Pop&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Rancho&family=Rubik+Glitch+Pop&family=Sofia&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#1f2a1f">
+</head>
+<body>
+    <div id="password-screen">
+      <div class="password-box">
+        <h2>🎄Before you proceed…</h2>
+        <p>Looks like this page has limited access.
+        <br>Try entering a secret phrase.</br></p>
+        <input type="password" id="password-input" placeholder="Enter the password">
+        <div id="password-error">Oops, try again 😿</div>
+        <button onclick="checkPassword()">Open 🩵</button>
+      </div>
+    </div>
+    <div id="protected-content" style="display:none;">
+    <div id="led-lights">
+      <div class="led" style="background-color: yellow;"></div>
+      <div class="led" style="background-color: red;"></div>
+      <div class="led" style="background-color: green;"></div>
+      <div class="led" style="background-color: blue;"></div>
+      <div class="led" style="background-color: yellow;"></div>
+	  <div class="led" style="background-color: red;"></div>
+      <div class="led" style="background-color: green;"></div>
+      <div class="led" style="background-color: blue;"></div>
+      <div class="led" style="background-color: yellow;"></div>
+      <!-- repeat as many as you want -->
+    </div>
+	<div id="led-left">
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+	  <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+    </div>
+
+    <div id="led-right">
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+	  <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+      <div class="led" style="background-color:red;"></div>
+      <div class="led" style="background-color:green;"></div>
+      <div class="led" style="background-color:blue;"></div>
+      <div class="led" style="background-color:yellow;"></div>
+    </div>
+    
+	<main>
+	  <h1>Merry Christmas!💌</h1>
+	  <p class="intro">
+	  Dear Abby,
+      <br>Wishing you a wonderful Christmas and a new year filled with love, warmth, and everything that makes your heart feel at home.
+      I hope this winter brings us even closer☃️</br>
+	  </p>
+	  <div class="music-container">
+        <button id="music-btn" aria-label="Toggle background music">
+         <span id="music-icon">🎵</span>
+         <span id="music-text">Play music</span>
+        </button>
+		<audio id="background-music" src="Coldplay - Christmas Lights.mp3"></audio>
+      </div>
+	  <div id="lyrics-container"></div>
+
+	  <section class="letters">
+	    <button onclick="openLetter(1)">This Year's Highlights</button>
+		<button onclick="openLetter(2)">Thank You</button>	
+		<button onclick="openLetter(3)">Next Year</button>
+	  </section>
+	  <section id="letter-1" class="letter hidden">
+        <div class="letter-content">
+        <button class="close" onclick="closeLetter(1)">×</button>
+	      <p>Dear Abby,
+          <br>This year has been really special for us. It’s the year we officially became a couple, but I also want to remember the friendship we shared before that. Those moments built the connection we have now, and they mean a lot to me. Even with the challenges and distance we faced, I feel how strong our bond is, and that makes me really happy.</br>
+          I know this year wasn’t always easy. We had misunderstandings, and sometimes it felt hard to understand each other. But even through the difficult times, I learned more about you - your thoughts, your feelings, and the way you see the world. That made me understand you better and love you in a deeper way. Our connection is meaningful and really dear to me.
+          <br>I’m really glad that we can say with confidence: “we are a couple,” “I’m yours and you’re mine.” Knowing that we share these feelings makes me feel the happiest, even when things get hard.</br>
+          - From Hanna
+          </p>
+        </div>
+	  </section>
+	  <section id="letter-2" class="letter hidden">
+        <div class="letter-content">
+        <button class="close" onclick="closeLetter(2)">×</button>
+		  <p>Dear Abby,
+          <br>I want to say thank you for being in my life. Thank you for staying with me, for accepting me as I am and for being patient even when I’m difficult. You light up my life in ways I can’t fully describe, even on the days that feel dark. Knowing that you’re here and care about me makes me feel really safe and happy.</br>
+          I also want to thank you for your gentle love. You somehow manage to never judge me, and I notice - you always try to be careful with my feelings. That means so much to me, more than I can put into words. Just having you in my life, someone who truly cares and tries their best, is a gift I’ll always be grateful for.
+          <br>- From Hanna</br>
+          </p>
+        </div>
+	  </section>
+	  <section id="letter-3" class="letter hidden">
+        <div class="letter-content">
+        <button class="close" onclick="closeLetter(3)">×</button>
+	      <p>Dear Abby,
+          <br>As we look toward next year, I just want to share my hopes for us and for you. I hope that we can continue building our connection, learning from each other, and enjoying the moments we have together. I also hope that you find more clarity about your goals and dreams, and that you feel happy and healthy in your life.</br>
+          I dream about our future together all the time and I want to be by your side as we grow. I hope next year brings peace, joy, and many small happy moments for both of us.
+          <br>We’ve come a long way together and I wish we keep moving forward.</br>
+          - From Hanna
+          </p>
+        </div>
+	  </section>
+	  <div id="christmas-tree">
+        <img src="tree.png" alt="Christmas Tree">
+      </div>
+	  <p style="text-align:center; font-size:0.9rem; opacity:0.8;">
+       Tip: You can save this page to your home screen so it’s always with you 💛
+      </p>
+	</main>
+	<div id="stars-container"></div>
+	<div id="background-animation"></div>
+	<script src="script.js"></script>
+    </div>
+</body>
